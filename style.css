@@ -1,10 +1,10 @@
 :root {
-  --bg-light: #f8fafc; /* Putih bersih */
-  --bg-card: #ffffff; /* Putih kartu */
-  --accent: #f97316; /* Oranye cerah (segar) */
-  --text-main: #1e293b; /* Abu-abu sangat gelap */
-  --text-dim: #64748b; /* Abu-abu standar */
-  --border-color: #e2e8f0; /* Border abu muda */
+  --bg-light: #f8fafc;
+  --bg-card: #ffffff;
+  --accent: #f97316;
+  --text-main: #1e293b;
+  --text-dim: #64748b;
+  --border-color: #e2e8f0;
 }
 
 * {
@@ -16,16 +16,17 @@ body {
   background-color: var(--bg-light);
   color: var(--text-main);
   margin: 0;
-  padding: 30px;
-  display: flex;
-  justify-content: center;
+  padding: 20px;
+  line-height: 1.5;
 }
 
 .container {
   width: 100%;
   max-width: 1000px;
+  margin: 0 auto; /* Memastikan container selalu di tengah */
 }
 
+/* Header */
 header {
   text-align: center;
   margin-bottom: 30px;
@@ -35,25 +36,25 @@ header {
 
 header h1 {
   margin: 0;
-  font-size: 36px;
+  font-size: 2rem;
 }
+
 header h1 span {
   color: var(--accent);
 }
-header p {
-  color: var(--text-dim);
-}
 
+/* Layout Utama */
 main {
   display: grid;
   grid-template-columns: 280px 1fr;
   gap: 25px;
 }
 
+/* Sidebar */
 .sidebar {
   background-color: var(--bg-card);
-  padding: 25px;
-  border-radius: 15px;
+  padding: 20px;
+  border-radius: 12px;
   border: 1px solid var(--border-color);
   height: fit-content;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
@@ -65,48 +66,31 @@ main {
 }
 
 .filter-group {
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 }
+
 .filter-group label {
   display: block;
-  font-size: 13px;
-  margin-bottom: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
   color: var(--text-dim);
   font-weight: bold;
 }
+
 .filter-group select {
   width: 100%;
-  padding: 12px;
+  padding: 10px;
   border-radius: 8px;
   background: white;
-  color: var(--text-main);
   border: 1px solid var(--border-color);
   cursor: pointer;
 }
-.filter-group select:focus {
-  border-color: var(--accent);
-  outline: none;
-}
 
-.hasil-irisan {
-  margin-top: 30px;
-  text-align: center;
-  background: #fff7ed;
-  padding: 15px;
-  border-radius: 10px;
-  border: 1px dashed var(--accent);
-}
-.hasil-irisan h2 {
-  margin: 0;
-  font-size: 32px;
-  color: var(--accent);
-}
-
+/* Movie Grid */
 .movie-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
   gap: 20px;
-  align-content: start;
 }
 
 .movie-card {
@@ -114,33 +98,62 @@ main {
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid var(--border-color);
-  transition: 0.3s;
-  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
 }
+
 .movie-card:hover {
   border-color: var(--accent);
   transform: translateY(-5px);
-  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
 }
 
-/* Kotak poster film */
 .movie-cover {
-  height: 120px;
+  height: 150px;
   background: linear-gradient(45deg, #f1f5f9, #e2e8f0);
-  border-bottom: 1px solid var(--border-color);
 }
+
 .movie-info {
-  padding: 15px;
-  text-align: left;
+  padding: 12px;
 }
+
 .movie-title {
-  font-size: 15px;
+  font-size: 0.95rem;
   font-weight: bold;
   margin-bottom: 5px;
-  color: var(--text-main);
 }
+
 .movie-tags {
-  font-size: 12px;
+  font-size: 0.8rem;
   color: var(--accent);
   font-weight: 600;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr; /* Sidebar tumpuk di atas konten */
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .movie-grid {
+    grid-template-columns: 1fr 1fr; /* Paksa 2 kolom agar tetap rapi */
+    gap: 10px;
+  }
 }
