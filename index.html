@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filter Film - Logika Himpunan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Logika <span>Himpunan</span></h1>
+        <p>Simulasi Irisan (A ∩ B ∩ C) pada Filter Streaming</p>
+      </header>
+
+      <main>
+        <aside class="sidebar">
+          <h3>Filter (Kriteria)</h3>
+
+          <div class="filter-group">
+            <label>Genre</label>
+            <select id="filter-genre" onchange="terapkanFilter()">
+              <option value="Semua">Semua Genre</option>
+              <option value="Action">Action</option>
+              <option value="Horror">Horror</option>
+              <option value="Comedy">Comedy</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label>Tahun Rilis</label>
+            <select id="filter-tahun" onchange="terapkanFilter()">
+              <option value="Semua">Semua Tahun</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+              <option value="2020">2020</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label>Negara</label>
+            <select id="filter-negara" onchange="terapkanFilter()">
+              <option value="Semua">Semua Negara</option>
+              <option value="Indonesia">Indonesia</option>
+              <option value="Korea">Korea</option>
+              <option value="USA">USA</option>
+            </select>
+          </div>
+
+          <div class="hasil-irisan">
+            <p>Total Film Sesuai:</p>
+            <h2 id="jumlah-hasil">0</h2>
+          </div>
+        </aside>
+
+        <section class="movie-grid" id="daftar-film"></section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

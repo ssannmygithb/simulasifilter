@@ -1,0 +1,252 @@
+[
+  {
+    "judul": "13 Bom di Jakarta",
+    "genre": "Action",
+    "tahun": 2023,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Agak Laen",
+    "genre": "Comedy",
+    "tahun": 2024,
+    "negara": "Indonesia"
+  },
+  { "judul": "Exhuma", "genre": "Horror", "tahun": 2024, "negara": "Korea" },
+  {
+    "judul": "Dune: Part Two",
+    "genre": "Action",
+    "tahun": 2024,
+    "negara": "USA"
+  },
+  {
+    "judul": "Avengers: Secret Wars",
+    "genre": "Action",
+    "tahun": 2027,
+    "negara": "USA"
+  },
+  {
+    "judul": "The Raid",
+    "genre": "Action",
+    "tahun": 2011,
+    "negara": "Indonesia"
+  },
+  { "judul": "Parasite", "genre": "Drama", "tahun": 2019, "negara": "Korea" },
+  {
+    "judul": "Train to Busan",
+    "genre": "Horror",
+    "tahun": 2016,
+    "negara": "Korea"
+  },
+  {
+    "judul": "Siksa Kubur",
+    "genre": "Horror",
+    "tahun": 2024,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "The Big 4",
+    "genre": "Action",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Bad Boys: Ride or Die",
+    "genre": "Action",
+    "tahun": 2024,
+    "negara": "USA"
+  },
+  {
+    "judul": "Extreme Job",
+    "genre": "Comedy",
+    "tahun": 2019,
+    "negara": "Korea"
+  },
+  {
+    "judul": "Pengabdi Setan 2: Communion",
+    "genre": "Horror",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Spider-Man: Beyond the Spider-Verse",
+    "genre": "Action",
+    "tahun": 2025,
+    "negara": "USA"
+  },
+  {
+    "judul": "Mencuri Raden Saleh",
+    "genre": "Action",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  { "judul": "Oppenheimer", "genre": "Drama", "tahun": 2023, "negara": "USA" },
+  {
+    "judul": "The Batman Part II",
+    "genre": "Action",
+    "tahun": 2026,
+    "negara": "USA"
+  },
+  {
+    "judul": "Miracle in Cell No. 7",
+    "genre": "Drama",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Squid Game: The Movie",
+    "genre": "Horror",
+    "tahun": 2025,
+    "negara": "Korea"
+  },
+  {
+    "judul": "Deadpool & Wolverine",
+    "genre": "Action",
+    "tahun": 2024,
+    "negara": "USA"
+  },
+  {
+    "judul": "Gundala",
+    "genre": "Action",
+    "tahun": 2019,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Cek Toko Sebelah 2",
+    "genre": "Comedy",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "The Wailing",
+    "genre": "Horror",
+    "tahun": 2016,
+    "negara": "Korea"
+  },
+  {
+    "judul": "John Wick: Chapter 4",
+    "genre": "Action",
+    "tahun": 2023,
+    "negara": "USA"
+  },
+  {
+    "judul": "Avatar: Fire and Ash",
+    "genre": "Action",
+    "tahun": 2025,
+    "negara": "USA"
+  },
+  {
+    "judul": "KKN di Desa Penari",
+    "genre": "Horror",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  { "judul": "Past Lives", "genre": "Drama", "tahun": 2023, "negara": "USA" },
+  {
+    "judul": "Budi Pekerti",
+    "genre": "Drama",
+    "tahun": 2023,
+    "negara": "Indonesia"
+  },
+  { "judul": "Reply 1988", "genre": "Drama", "tahun": 2015, "negara": "Korea" },
+  {
+    "judul": "Warkop DKI Reborn",
+    "genre": "Comedy",
+    "tahun": 2016,
+    "negara": "Indonesia"
+  },
+  { "judul": "Smile 2", "genre": "Horror", "tahun": 2024, "negara": "USA" },
+  {
+    "judul": "The Outlaws",
+    "genre": "Action",
+    "tahun": 2017,
+    "negara": "Korea"
+  },
+  {
+    "judul": "A Quiet Place: Day One",
+    "genre": "Horror",
+    "tahun": 2024,
+    "negara": "USA"
+  },
+  {
+    "judul": "Suzzanna: Bernapas dalam Kubur",
+    "genre": "Horror",
+    "tahun": 2018,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Everything Everywhere All at Once",
+    "genre": "Action",
+    "tahun": 2022,
+    "negara": "USA"
+  },
+  {
+    "judul": "Ngeri-Ngeri Sedap",
+    "genre": "Comedy",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  { "judul": "Broker", "genre": "Drama", "tahun": 2022, "negara": "Korea" },
+  { "judul": "M3GAN 2.0", "genre": "Horror", "tahun": 2025, "negara": "USA" },
+  {
+    "judul": "Srimulat: Hil yang Mustahal",
+    "genre": "Comedy",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "My Annoying Brother",
+    "genre": "Comedy",
+    "tahun": 2016,
+    "negara": "Korea"
+  },
+  {
+    "judul": "The Conjuring: Last Rites",
+    "genre": "Horror",
+    "tahun": 2025,
+    "negara": "USA"
+  },
+  {
+    "judul": "Satria Dewa: Gatotkaca",
+    "genre": "Action",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  { "judul": "Minari", "genre": "Drama", "tahun": 2020, "negara": "USA" },
+  {
+    "judul": "Pamali",
+    "genre": "Horror",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "Decision to Leave",
+    "genre": "Drama",
+    "tahun": 2022,
+    "negara": "Korea"
+  },
+  { "judul": "Shrek 5", "genre": "Comedy", "tahun": 2026, "negara": "USA" },
+  {
+    "judul": "Sri Asih",
+    "genre": "Action",
+    "tahun": 2022,
+    "negara": "Indonesia"
+  },
+  {
+    "judul": "20th Century Girl",
+    "genre": "Drama",
+    "tahun": 2022,
+    "negara": "Korea"
+  },
+  {
+    "judul": "Five Nights at Freddy's 2",
+    "genre": "Horror",
+    "tahun": 2025,
+    "negara": "USA"
+  },
+  {
+    "judul": "Kang Mak (From Pee Mak)",
+    "genre": "Comedy",
+    "tahun": 2024,
+    "negara": "Indonesia"
+  }
+]
